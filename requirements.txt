@@ -1,0 +1,49 @@
+# ============================================================================
+# PROJECT DEPENDENCIES
+# ============================================================================
+# Install all dependencies with: pip install -r requirements.txt
+
+# ============================================================================
+# WEB SCRAPING LIBRARIES
+# ============================================================================
+# requests - HTTP client for making web requests
+requests==2.31.0
+
+# beautifulsoup4 - HTML parsing and navigation
+beautifulsoup4==4.12.2
+
+# ============================================================================
+# DATA PROCESSING & ANALYSIS
+# ============================================================================
+# pandas - Data manipulation and CSV handling
+pandas==2.3.3
+
+# numpy - Numerical computing arrays
+numpy==2.3.5
+
+# feature-engine - Feature engineering and data preprocessing
+# Used for: MeanMedianImputer (missing value imputation)
+feature-engine>=1.6.0
+
+# scikit-learn - Machine learning algorithms (future use)
+# Needed for: training models, scaling, encoding categorical variables
+scikit-learn>=1.3.0
+
+# ============================================================================
+# DATA PROFILING & VISUALIZATION
+# ============================================================================
+# ydata-profiling - Automated data profiling (WARNING: requires Python < 3.14)
+# Note: Currently incompatible with Python 3.14
+# ydata-profiling==4.6.4
+
+# matplotlib - Data visualization plots and graphs
+matplotlib==3.10.8
+
+# ============================================================================
+# NOTES
+# ============================================================================
+# Python Version: 3.14.0
+# Note: ydata-profiling is NOT compatible with Python 3.14
+#       All versions require Python < 3.14
+#       For profiling, use Python 3.12 or 3.13 in a separate environment
+
